@@ -1,0 +1,44 @@
+{
+  // ---- No AI help while solving (interview conditions) ----
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false },
+  "github.copilot.editor.enableAutoCompletions": false,
+
+  // ---- LeetCode extension: flat folder, files like 1768.merge-strings-alternately.py ----
+  "leetcode.endpoint": "leetcode",
+  "leetcode.defaultLanguage": "python3",
+  "leetcode.filePath": {
+    "default": {
+      "folder": "",
+      "filename": "${id}.${kebab-case-name}.${ext}"
+    }
+  },
+  "leetcode.editor.shortcuts": ["submit", "test", "description"],
+
+  // ---- Python: IntelliSense via Pylance ----
+  "python.languageServer": "Pylance",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "python.analysis.inlayHints.functionReturnTypes": true,
+
+  // ---- Python: Ruff formats + fixes on save ----
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  // ---- General editor ----
+  "editor.rulers": [88],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ruff_cache": true
+  }
+}
