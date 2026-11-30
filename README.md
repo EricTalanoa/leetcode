@@ -6,7 +6,7 @@ My LeetCode practice in **Python** (plus SQL). Solutions are written and tested 
 
 Every solution in this repo is written by me, without AI assistance. AI autocomplete (Copilot and inline suggestions) is turned off in this workspace's `.vscode/settings.json`, and no AI tools are used to generate or debug solutions. 
 
-(AI Usage in Git Setup)
+(AI Usage in Git Setup & README Updates)
 
 ## Progress
 
