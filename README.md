@@ -13,6 +13,7 @@ Every solution in this repo is written by me, without AI assistance. AI autocomp
 | # | Problem | Difficulty | Approach | Time | Space |
 |---|---------|------------|----------|------|-------|
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Two pointers | O(n + m) | O(n + m) |
+| 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Math (GCD) | O(n + m) | O(n + m) |
 
 ## Layout
 
