@@ -8,9 +8,9 @@ Every solution in this repo is written by me, without AI assistance. AI autocomp
 
 ## Progress
 
-| # | Problem | Difficulty | Approach | Time | Space |
-|---|---------|------------|----------|------|-------|
-| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Two pointers | O(n + m) | O(n + m) |
+| #    | Problem                                                                              | Difficulty | Approach     | Time     | Space    |
+| ---- | ------------------------------------------------------------------------------------ | ---------- | ------------ | -------- | -------- |
+| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy       | Two pointers | O(n + m) | O(n + m) |
 
 ## Layout
 
